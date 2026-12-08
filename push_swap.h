@@ -4,6 +4,7 @@
 #include "./Utils/libftprintf/ft_printf.h"
 #include <stdarg.h>
 #include "./Operation/Operation.h"
+#include "./parse/parse_utils.h"
 
 
 

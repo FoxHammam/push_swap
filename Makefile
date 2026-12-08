@@ -14,7 +14,9 @@ SRC = main.c \
       utils.c \
 	  parsing.c\
 	  Operation/swap.c\
-	  Operation/Rotate.c
+	  Operation/Rotate.c\
+	  parse/ft_split.c\
+	  parse/parse_utils.c
 
 OBJ = $(SRC:.c=.o)
 
