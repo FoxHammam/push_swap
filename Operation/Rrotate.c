@@ -9,7 +9,7 @@ void Rrotate(t_stack **head)
     if (!head || !*head || !(*head)->next)
 		return ;
     current = *head;
-    while(current->next == NULL)
+    while(current->next != NULL)
     {
         previuse = current;
         current = current->next;
@@ -18,4 +18,20 @@ void Rrotate(t_stack **head)
     temp->next = *head;
     *head = temp;
     previuse->next = NULL;
+}
+
+void rra(t_stack **a)
+{
+    Rrotate(a);
+}
+
+void rrb(t_stack **b)
+{
+    Rrotate(b);
+}
+
+void rrr(t_stack **a , t_stack **b)
+{
+    Rrotate(a);
+    Rrotate(b);
 }

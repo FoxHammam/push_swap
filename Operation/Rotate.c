@@ -13,3 +13,19 @@ void  Rotate(t_stack **head)
     temp->next = NULL;
     last->next = temp;
 }
+
+void ra(t_stack **a)
+{
+    Rotate(a);
+}
+
+void rb(t_stack **b)
+{
+    Rotate(b);
+}
+
+void rr(t_stack **a , t_stack **b)
+{
+    Rotate(a);
+    Rotate(b);
+}

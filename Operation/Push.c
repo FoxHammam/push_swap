@@ -16,3 +16,13 @@ void    Push(t_stack **a , t_stack **b)
     temp->next = *b;
     *b = temp;
 }
+
+void pa(t_stack **a ,t_stack **b)
+{
+    push(b, a);
+}
+
+void pb(t_stack **a ,t_stack **b)
+{
+    push(a, b);
+}
