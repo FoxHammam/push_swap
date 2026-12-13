@@ -12,11 +12,11 @@ INCLUDES = -I. -I$(PRINTF_DIR)
 
 SRC = main.c \
       utils.c \
-	  parsing.c\
+	  parse/parsing.c\
 	  Operation/swap.c\
 	  Operation/Rotate.c\
 	  parse/ft_split.c\
-	  parse/parse_utils.c
+	  parse/parse_utlis.c
 
 OBJ = $(SRC:.c=.o)
 

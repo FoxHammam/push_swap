@@ -1,6 +1,28 @@
 #include "../push_swap.h"
 
-static size_t	arr_len(char const *s, char c)
+static size_t	ft_strlcpy(char *dst, const char *src, size_t size)
+{
+	size_t	i;
+
+	i = 0;
+	if (size == 0)
+	{
+		while (src[i])
+			i++;
+		return (i);
+	}
+	while (i < size - 1 && src[i])
+	{
+		dst[i] = src[i];
+		i++;
+	}
+	dst[i] = '\0';
+	while (src[i])
+		i++;
+	return (i);
+}
+
+size_t	arr_len(char const *s, char c)
 {
 	size_t	i;
 	size_t	count;
@@ -16,7 +38,7 @@ static size_t	arr_len(char const *s, char c)
 	return (count);
 }
 
-static int	arr_free(char **arr, size_t k)
+int	arr_free(char **arr, size_t k)
 {
 	size_t	i;
 

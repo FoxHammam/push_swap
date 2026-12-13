@@ -15,4 +15,5 @@ int parse(int ac, char **av , t_stack **head);
 t_stack  *stacklast(t_stack *lst);
 t_stack *newStack(int data);
 
+
 #endif

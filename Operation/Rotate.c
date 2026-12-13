@@ -5,9 +5,11 @@ void  Rotate(t_stack **head)
     t_stack *last;
     t_stack *temp;
 
-    last = stacklast(head);
-    temp = head;
-    *(head)->next = *(head)->next;
+    if (!head || !*head || !(*head)->next)
+		return ;
+    last = stacklast(*head);
+    temp = *head;
+    *head = (*head)->next;
+    temp->next = NULL;
     last->next = temp;
-    temp->next = null;
 }

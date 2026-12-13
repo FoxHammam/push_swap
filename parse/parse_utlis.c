@@ -1,3 +1,4 @@
+#include "../push_swap.h"
 int     ft_atoi(const char *nptr)
 {
         int     i;
@@ -32,4 +33,5 @@ int has_dup(t_stack *list , int num)
                         return (1);
                 list = list->next;
         }
+        return(0);
 }
